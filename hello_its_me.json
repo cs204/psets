@@ -1,0 +1,5 @@
+{
+	"files":["hello.c", "hello"],
+	"output":"Как Вас зовут? Привет, Вася"
+	"run":"echo Вася | ./hello "
+}
