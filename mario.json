@@ -1,5 +1,5 @@
 {
 	"files": ["mario.c"],
 	"output": "Высота:   #\n ##\n###\n",
-	"run": "echo 3 | ./mario;"
+	"run": "make mario; echo 3 | ./mario;"
 }
